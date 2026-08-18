@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_explore_plots",
+  "source_file": "project.sas",
+  "source_blob_sha": "33a868cf9262308ba92dd1aa0deab05ee03ab1c9",
+  "source_commit": "7379321751883013fdf965cc00dc555888e48b03",
+  "notes": "Adapted the exploratory-plots stage: PROC SGPLOT vbox (MSRP by Drive_Wheels, by Vehicle_type) and PROC SGSCATTER regression matrix, unmodified apart from the data substitution."
+}

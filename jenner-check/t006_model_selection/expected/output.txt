@@ -1,0 +1,113 @@
+The GLMSELECT Procedure
+
+
+Dependent Variable: log_msrp
+
+
+Number of Observations Used: 29
+
+                     Class Level Information                     
+
+       Class    Levels                                     Values
+------------  --------  -----------------------------------------
+drive_wheels         3                             All Front Rear
+vehicle_type         6  Minivan Pickup SUV Sedan Sports Car Wagon
+
+                 Parameter Estimates                 
+
+Parameter                    Estimate  Standard Error
+-----------------------  ------------  --------------
+Intercept                     4.50765         4.85793
+Engine_Size                   0.22799         0.28072
+Number_of_Cylinders          0.021688         0.11506
+Horsepower                 0.00049895       0.0014435
+MPG___Hwy                    0.016910        0.027100
+Weight                   -0.000063686      0.00013089
+Wheelbase                   -0.037620        0.023488
+Length                      0.0084400       0.0069456
+Width                        0.097265        0.085009
+Drive_Wheels All             -0.20129         0.16527
+Drive_Wheels Front           0.081016         0.11569
+Vehicle_Type Minivan         -0.75016         0.56635
+Vehicle_Type Pickup          -0.30158         0.32513
+Vehicle_Type SUV           -0.0075766         0.45031
+Vehicle_Type Sedan           0.053202         0.14151
+Vehicle_Type Sports Car       0.46223         0.45636
+
+R-Square            0.8922    Adj R-Sq            0.6899
+
+
+The GLMSELECT Procedure
+
+
+Dependent Variable: log_msrp
+
+
+Number of Observations Used: 29
+
+                     Class Level Information                     
+
+       Class    Levels                                     Values
+------------  --------  -----------------------------------------
+drive_wheels         3                             All Front Rear
+vehicle_type         6  Minivan Pickup SUV Sedan Sports Car Wagon
+
+                                                        Forward Selection Summary                                                        
+
+    Step    Action                   Effect  Number Effects In  R-Square  Adj R-Sq        AIC       AICC        BIC        SBC       C(p)
+--------  --------  -----------------------  -----------------  --------  --------  ---------  ---------  ---------  ---------  ---------
+       1   Entered      Number_of_Cylinders                  1    0.7081    0.6973  -106.2557  -105.7941  -103.5211  -103.5211  -106.2557
+       2   Entered  Vehicle_Type Sports Car                  2    0.7834    0.7667  -112.9017  -111.9417  -108.7998  -108.7998  -112.9017
+       3   Entered     Vehicle_Type Minivan                  3    0.8013    0.7774  -113.4082  -111.7415  -107.9390  -107.9390  -113.4082
+       4   Entered       Vehicle_Type Sedan                  4    0.8230    0.7935  -114.7604  -112.1518  -107.9240  -107.9240  -114.7604
+
+               Parameter Estimates               
+
+Parameter                Estimate  Standard Error
+-----------------------  --------  --------------
+Intercept                 9.39871         0.26549
+Number_of_Cylinders       0.14084        0.037372
+Vehicle_Type Minivan     -0.23451         0.10781
+Vehicle_Type Sedan       -0.11167        0.065115
+Vehicle_Type Sports Car   0.23607        0.081939
+
+R-Square            0.8230    Adj R-Sq            0.7935
+
+
+The GLMSELECT Procedure
+
+
+Dependent Variable: log_msrp
+
+
+Number of Observations Used: 29
+
+                     Class Level Information                     
+
+       Class    Levels                                     Values
+------------  --------  -----------------------------------------
+drive_wheels         3                             All Front Rear
+vehicle_type         6  Minivan Pickup SUV Sedan Sports Car Wagon
+
+                                                       Stepwise Selection Summary                                                        
+
+    Step    Action                   Effect  Number Effects In  R-Square  Adj R-Sq        AIC       AICC        BIC        SBC       C(p)
+--------  --------  -----------------------  -----------------  --------  --------  ---------  ---------  ---------  ---------  ---------
+       1   Entered      Number_of_Cylinders                  1    0.7081    0.6973  -106.2557  -105.7941  -103.5211  -103.5211  -106.2557
+       2   Entered  Vehicle_Type Sports Car                  2    0.7834    0.7667  -112.9017  -111.9417  -108.7998  -108.7998  -112.9017
+       3   Entered     Vehicle_Type Minivan                  3    0.8013    0.7774  -113.4082  -111.7415  -107.9390  -107.9390  -113.4082
+       4   Entered       Vehicle_Type Sedan                  4    0.8230    0.7935  -114.7604  -112.1518  -107.9240  -107.9240  -114.7604
+
+               Parameter Estimates               
+
+Parameter                Estimate  Standard Error
+-----------------------  --------  --------------
+Intercept                 9.39871         0.26549
+Number_of_Cylinders       0.14084        0.037372
+Vehicle_Type Minivan     -0.23451         0.10781
+Vehicle_Type Sedan       -0.11167        0.065115
+Vehicle_Type Sports Car   0.23607        0.081939
+
+R-Square            0.8230    Adj R-Sq            0.7935
+
+

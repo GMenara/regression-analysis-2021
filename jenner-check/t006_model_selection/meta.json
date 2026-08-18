@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_model_selection",
+  "source_file": "project.sas",
+  "source_blob_sha": "33a868cf9262308ba92dd1aa0deab05ee03ab1c9",
+  "source_commit": "7379321751883013fdf965cc00dc555888e48b03",
+  "notes": "Adapted the model-selection stage: three PROC GLMSELECT calls (backward/forward/stepwise) with CLASS Drive_Wheels Vehicle_type, unmodified apart from the data substitution."
+}

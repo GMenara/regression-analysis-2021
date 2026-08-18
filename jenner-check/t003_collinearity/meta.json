@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_collinearity",
+  "source_file": "project.sas",
+  "source_blob_sha": "33a868cf9262308ba92dd1aa0deab05ee03ab1c9",
+  "source_commit": "7379321751883013fdf965cc00dc555888e48b03",
+  "notes": "Adapted the collinearity-check stage: PROC REG with VIF option and PROC CORR (best=4, nosimple), unmodified apart from the data substitution."
+}

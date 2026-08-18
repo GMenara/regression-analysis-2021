@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_impute_print",
+  "source_file": "project.sas",
+  "source_blob_sha": "33a868cf9262308ba92dd1aa0deab05ee03ab1c9",
+  "source_commit": "7379321751883013fdf965cc00dc555888e48b03",
+  "notes": "Adapted the import+imputation+print stage of project.sas. PROC IMPORT of the local xlsx (/folders/myfolders/xlsx datasets/Vehicle Data.xlsx) was replaced with an inline DATALINES block matching the same column names/shapes (sashelp.cars-derived values), with a few numeric cells left missing to exercise the original's imputation logic exactly as the author wrote it (numeric var compared to ' ')."
+}
