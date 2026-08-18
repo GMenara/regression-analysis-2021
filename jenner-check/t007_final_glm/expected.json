@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T03:45:00Z",
+  "_captured_run_id": "r_beb0c6cfdc3c4c0ea6f66c4fdfad1b9c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC GLM data=log_vehicle_data",
+    "NOTE: PROC PRINT data=vehicle_data_out",
+    "NOTE: PROC PRINT completed: 29 observations printed, 16 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

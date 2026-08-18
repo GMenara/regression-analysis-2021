@@ -1,0 +1,29 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA vehicle_data
+
+NOTE: Processing inline DATALINES (29 lines)
+
+NOTE: Read 29 rows from DATALINES.
+NOTE: Wrote vehicle_data (29 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA vehicle_data
+
+
+NOTE: Read 29 rows from vehicle_data.
+NOTE: Wrote vehicle_data (29 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA vehicle_data
+
+
+NOTE: Read 29 rows from vehicle_data.
+NOTE: Wrote vehicle_data (29 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=vehicle_data
+
+NOTE: PROC PRINT completed: 29 observations printed, 12 variables

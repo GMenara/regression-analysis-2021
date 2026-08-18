@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-18T03:45:00Z",
+  "_captured_run_id": "r_58b4d1e19469405387713b5ebe6ce5b2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SGPLOT data=vehicle_data",
+    "NOTE: PROC SGSCATTER data=vehicle_data",
+    "NOTE: PROC SGSCATTER output written to: ./ods_output/sgscatter.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

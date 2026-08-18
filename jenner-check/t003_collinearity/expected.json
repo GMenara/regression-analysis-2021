@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T03:45:00Z",
+  "_captured_run_id": "r_a9447ef1c1f34b0dba220dc0222e3ca1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC REG data=vehicle_data",
+    "NOTE: PROC CORR data=vehicle_data"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
